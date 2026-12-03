@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
+    // Konfigurasi tema warna kustom (perpaduan hijau emerald & biru/sky)
     tailwind.config = {
       theme: {
         extend: {
@@ -34,6 +35,7 @@
 </head>
 <body class="bg-brand-bg text-stone-100 antialiased selection:bg-brand-accent selection:text-stone-950">
 
+  <!-- Navigasi Atas -->
   <header class="sticky top-0 z-40 border-b border-brand-border/80 bg-brand-bg/90 backdrop-blur">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
       <a href="#" class="text-lg font-bold tracking-tight text-white">
@@ -50,6 +52,7 @@
     </div>
   </header>
 
+  <!-- Bagian Hero -->
   <section class="relative overflow-hidden">
     <div aria-hidden="true" class="pointer-events-none absolute -top-24 right-1/4 h-72 w-72 rounded-full bg-emerald-500/10 blur-3xl"></div>
     <div aria-hidden="true" class="pointer-events-none absolute bottom-0 left-10 h-60 w-60 rounded-full bg-sky-500/10 blur-3xl"></div>
@@ -78,6 +81,7 @@
     </div>
   </section>
 
+  <!-- Bagian Tentang Kami -->
   <section id="tentang" class="border-y border-brand-border bg-brand-surface/70 py-20">
     <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-2 md:items-center">
       <div>
@@ -108,6 +112,7 @@
     </div>
   </section>
 
+  <!-- Bagian Layanan Utama -->
   <section id="layanan" class="mx-auto max-w-6xl px-4 py-20">
     <div class="max-w-xl">
       <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Apa yang Kami Kerjakan</span>
@@ -142,6 +147,7 @@
     </div>
   </section>
 
+  <!-- Bagian Formulir Kontak (Hanya Satu Form) -->
   <section id="kontak" class="border-t border-brand-border bg-brand-surface/70 py-20">
     <div class="mx-auto max-w-3xl px-4">
       <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Diskusi Proyek</span>
@@ -168,100 +174,6 @@
           <textarea id="pesan" name="pesan" rows="4" required placeholder="Ceritakan kebutuhan atau pertanyaan Anda..."
             class="mt-1.5 w-full rounded-lg border border-brand-border bg-brand-bg px-3.5 py-2.5 text-sm text-white placeholder-stone-500 focus:border-emerald-400 focus:outline-none"></textarea>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="tentang" class="border-y border-brand-border bg-brand-surface/70 py-20">
-    <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-2 md:items-center">
-      <div>
-        <span class="text-xs font-semibold uppercase tracking-wider text-green-400">Profil Singkat</span>
-        <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">Tentang Kami</h2>
-        <p class="mt-4 text-stone-300 leading-relaxed">
-          Berfokus pada keandalan sistem dan ketepatan eksekusi. Setiap proyek dirancang agar mudah dirawat, aman, dan sesuai dengan kebutuhan nyata di lapangan.
-        </p>
-      </div>
-      <div class="grid grid-cols-2 gap-4">
-        <div class="rounded-xl border border-brand-border bg-brand-card p-5">
-          <div class="text-2xl font-bold text-green-400">99.9%</div>
-          <div class="mt-1 text-xs text-stone-400">Target Uptime Sistem</div>
-        </div>
-        <div class="rounded-xl border border-brand-border bg-brand-card p-5">
-          <div class="text-2xl font-bold text-lime-400">24/7</div>
-          <div class="mt-1 text-xs text-stone-400">Monitoring &amp; Respons</div>
-        </div>
-        <div class="rounded-xl border border-brand-border bg-brand-card p-5">
-          <div class="text-2xl font-bold text-green-400">Modular</div>
-          <div class="mt-1 text-xs text-stone-400">Arsitektur Terstruktur</div>
-        </div>
-        <div class="rounded-xl border border-brand-border bg-brand-card p-5">
-          <div class="text-2xl font-bold text-lime-400">Scalable</div>
-          <div class="mt-1 text-xs text-stone-400">Siap Tumbuh Bersama</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="layanan" class="mx-auto max-w-6xl px-4 py-20">
-    <div class="max-w-xl">
-      <span class="text-xs font-semibold uppercase tracking-wider text-green-400">Apa yang Kami Kerjakan</span>
-      <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">Layanan Utama</h2>
-      <p class="mt-3 text-sm text-stone-400 sm:text-base">
-        Pilih layanan sesuai kebutuhan operasional dan pengembangan sistem Anda.
-      </p>
-    </div>
-
-    <div class="mt-10 grid gap-6 md:grid-cols-3">
-      <div class="rounded-2xl border border-brand-border bg-brand-card p-6 hover:border-green-400/40 transition">
-        <div class="mb-4 h-1 w-10 rounded-full bg-green-400"></div>
-        <h3 class="text-lg font-semibold text-white">Administrasi &amp; Jaringan</h3>
-        <p class="mt-2 text-sm leading-relaxed text-stone-400">
-          Penataan jaringan lokal, konfigurasi server, routing/addressing, dan pemeliharaan stabilitas koneksi.
-        </p>
-      </div>
-      <div class="rounded-2xl border border-brand-border bg-brand-card p-6 hover:border-lime-400/40 transition">
-        <div class="mb-4 h-1 w-10 rounded-full bg-lime-400"></div>
-        <h3 class="text-lg font-semibold text-white">Aplikasi Web &amp; Database</h3>
-        <p class="mt-2 text-sm leading-relaxed text-stone-400">
-          Pembuatan landing page, formulir data terhubung database PostgreSQL, dan panel pencatatan sederhana.
-        </p>
-      </div>
-      <div class="rounded-2xl border border-brand-border bg-brand-card p-6 hover:border-green-400/40 transition">
-        <div class="mb-4 h-1 w-10 rounded-full bg-green-400"></div>
-        <h3 class="text-lg font-semibold text-white">Audit &amp; Optimalisasi</h3>
-        <p class="mt-2 text-sm leading-relaxed text-stone-400">
-          Identifikasi bottleneck performa, perbaikan konfigurasi, dan dokumentasi teknis yang jelas.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section id="kontak" class="border-t border-brand-border bg-brand-surface/70 py-20">
-    <div class="mx-auto max-w-3xl px-4">
-      <span class="text-xs font-semibold uppercase tracking-wider text-green-400">Diskusi Proyek</span>
-      <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">Kirim Pesan</h2>
-      <p class="mt-2 text-sm text-stone-400">
-        Pesan akan langsung tersimpan ke database Supabase.
-      </p>
-
-      <form id="contact-form" class="mt-8 space-y-4 rounded-2xl border border-brand-border bg-brand-card p-6">
-        <div>
-          <label for="nama" class="block text-sm font-medium text-stone-200">Nama</label>
-          <input id="nama" name="nama" type="text" required placeholder="Nama lengkap atau instansi"
-            class="mt-1.5 w-full rounded-lg border border-brand-border bg-brand-bg px-3.5 py-2.5 text-sm text-white placeholder-stone-500 focus:border-green-400 focus:outline-none" />
-        </div>
-
-        <div>
-          <label for="email" class="block text-sm font-medium text-stone-200">Email / Kontak</label>
-          <input id="email" name="email" type="text" required placeholder="nama@email.com atau no. WA"
-            class="mt-1.5 w-full rounded-lg border border-brand-border bg-brand-bg px-3.5 py-2.5 text-sm text-white placeholder-stone-500 focus:border-green-400 focus:outline-none" />
-        </div>
-
-        <div>
-          <label for="pesan" class="block text-sm font-medium text-stone-200">Pesan</label>
-          <textarea id="pesan" name="pesan" rows="4" required placeholder="Ceritakan kebutuhan atau pertanyaan Anda..."
-            class="mt-1.5 w-full rounded-lg border border-brand-border bg-brand-bg px-3.5 py-2.5 text-sm text-white placeholder-stone-500 focus:border-green-400 focus:outline-none"></textarea>
-        </div>
 
         <button id="submit-btn" type="submit"
           class="w-full rounded-lg bg-brand-accent px-5 py-3 text-sm font-semibold text-stone-950 hover:bg-brand-accentHover disabled:opacity-50 transition">
@@ -273,13 +185,19 @@
     </div>
   </section>
 
+  <!-- Footer -->
   <footer class="border-t border-brand-border py-8 text-center text-xs text-stone-500">
     &copy; <span id="year"></span> Nusantara Karya. All rights reserved.
   </footer>
 
   <script>
-    document.getElementById("year").textContent = String(new Date().getFullYear());
+    // Set tahun berjalan di footer secara aman
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
 
+    // Konfigurasi koneksi Supabase
     const SUPABASE_URL = "https://pxwkzisqiumufvnhxrhl.supabase.co";
     const SUPABASE_ANON_KEY = "sb_publishable_Ca8Xq3SwtSjnEU20VM6Q0A_QB3rTWy-";
 
@@ -287,6 +205,8 @@
     try {
       if (window.supabase && typeof window.supabase.createClient === "function") {
         supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      } else {
+        console.error("SDK Supabase tidak tersedia pada window.");
       }
     } catch (initError) {
       console.error("Gagal menginisialisasi Supabase client:", initError);
@@ -296,48 +216,50 @@
     const submitBtn = document.getElementById("submit-btn");
     const statusMsg = document.getElementById("status-msg");
 
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Mengirim...";
-      statusMsg.textContent = "";
-      statusMsg.className = "text-sm font-medium";
+    if (form && submitBtn && statusMsg) {
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Mengirim...";
+        statusMsg.textContent = "";
+        statusMsg.className = "text-sm font-medium";
 
-      if (!supabaseClient) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Kirim Pesan";
-        statusMsg.textContent = "Layanan database belum siap. Silakan muat ulang halaman.";
-        statusMsg.classList.add("text-rose-400");
-        return;
-      }
-
-      const payload = {
-        nama: form.nama.value.trim(),
-        email: form.email.value.trim(),
-        pesan: form.pesan.value.trim(),
-      };
-
-      try {
-        const { error } = await supabaseClient
-          .from("pesan_kontak")
-          .insert([payload]);
-
-        if (error) {
-          throw error;
+        if (!supabaseClient) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Kirim Pesan";
+          statusMsg.textContent = "Koneksi database belum siap. Coba muat ulang halaman.";
+          statusMsg.classList.add("text-rose-400");
+          return;
         }
 
-        form.reset();
-        statusMsg.textContent = "Pesan berhasil dikirim dan tersimpan.";
-        statusMsg.classList.add("text-emerald-400");
-      } catch (err) {
-        console.error("Gagal mengirim pesan ke Supabase:", err);
-        statusMsg.textContent = "Gagal mengirim pesan. Cek konfigurasi Supabase atau RLS policy.";
-        statusMsg.classList.add("text-rose-400");
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Kirim Pesan";
-      }
-    });
+        const payload = {
+          nama: form.nama.value.trim(),
+          email: form.email.value.trim(),
+          pesan: form.pesan.value.trim(),
+        };
+
+        try {
+          const { error } = await supabaseClient
+            .from("pesan_kontak")
+            .insert([payload]);
+
+          if (error) {
+            throw error;
+          }
+
+          form.reset();
+          statusMsg.textContent = "Pesan berhasil dikirim dan tersimpan.";
+          statusMsg.classList.add("text-emerald-400");
+        } catch (err) {
+          console.error("Gagal mengirim pesan ke Supabase:", err);
+          statusMsg.textContent = "Gagal mengirim pesan. Cek tabel 'pesan_kontak' dan RLS policy di Supabase.";
+          statusMsg.classList.add("text-rose-400");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Kirim Pesan";
+        }
+      });
+    }
   </script>
 </body>
-        </html>
+            </html>
