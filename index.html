@@ -252,7 +252,8 @@
           statusMsg.classList.add("text-emerald-400");
         } catch (err) {
           console.error("Gagal mengirim pesan ke Supabase:", err);
-          statusMsg.textContent = "Gagal mengirim pesan. Cek tabel 'pesan_kontak' dan RLS policy di Supabase.";
+          const detailError = err && err.message ? ` (${err.message})` : "";
+          statusMsg.textContent = "Gagal mengirim pesan." + detailError;
           statusMsg.classList.add("text-rose-400");
         } finally {
           submitBtn.disabled = false;
@@ -262,4 +263,4 @@
     }
   </script>
 </body>
-            </html>
+  </html>
